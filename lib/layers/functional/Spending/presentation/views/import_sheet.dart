@@ -40,7 +40,7 @@ class _ImportSheetState extends State<_ImportSheet> {
   CsvParsed? _parsed;
   String _fileName = '';
   String? _error;
-  ImportMode _mode = ImportMode.replace;
+  ImportMode _mode = ImportMode.append;
 
   void _handle(String name, String text) {
     final result = parseCsv(text, rules: context.read<SpendingCubit>().state.rules);
